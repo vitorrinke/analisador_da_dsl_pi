@@ -1,1 +1,1 @@
-faça o download da pasta e de clike duplo en parser.py dentro da pasta dls_parser
+faça o download da pasta e de clike duplo en parser.py
