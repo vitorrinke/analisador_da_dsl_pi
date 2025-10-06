@@ -1,1 +1,1 @@
-faça o download da pasta e de clike duplo en parser.py
+faça o download da pasta extraia a pasta, de duplo clike en analisador_da_dsl_pi-main e de duplo clike en parser.py
